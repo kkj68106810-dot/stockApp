@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">나스닥 Top 10</string>
+    <string name="app_title">나스닥 Top 10</string>
+    <string name="retry">다시 시도</string>
+    <string name="color_style_korean">한국식 색상</string>
+    <string name="color_style_us">미국식 색상</string>
+    <string name="updated_at">업데이트 %1$s KST</string>
+    <string name="updated_unknown">업데이트 시각 없음</string>
+    <string name="badge_cached">캐시</string>
+    <string name="badge_refresh_failed">새로고침 실패</string>
+    <string name="index_nasdaq">나스닥 종합</string>
+    <string name="index_ndx">나스닥 100</string>
+    <string name="index_usdkrw">원/달러</string>
+    <string name="sort_market_cap">시가총액순</string>
+    <string name="sort_change">등락률순</string>
+    <string name="sort_price">가격순</string>
+    <string name="loading">시세를 불러오는 중…</string>
+    <string name="empty_error">시세를 불러오지 못했습니다. 네트워크를 확인한 뒤 다시 시도해 주세요.</string>
+    <string name="range_1d">1일</string>
+    <string name="range_1w">1주</string>
+    <string name="range_1mo">1개월</string>
+    <string name="range_3mo">3개월</string>
+    <string name="range_1y">1년</string>
+    <string name="metric_open">시가</string>
+    <string name="metric_high">고가</string>
+    <string name="metric_low">저가</string>
+    <string name="metric_prev_close">전일 종가</string>
+    <string name="metric_volume">거래량</string>
+    <string name="metric_week52_high">52주 최고</string>
+    <string name="metric_week52_low">52주 최저</string>
+    <string name="metric_currency_exchange">통화/거래소</string>
+    <string name="chart_unavailable">차트를 불러오지 못했습니다</string>
+    <string name="krw_approx">약 %1$s</string>
+    <string name="rank_badge">%1$d</string>
+    <string name="cd_sparkline">%1$s 미니 차트</string>
+    <string name="cd_price_chart">%1$s 가격 차트</string>
+    <string name="cd_refresh">시세 새로고침</string>
+    <string name="cd_color_toggle">등락 색상 전환</string>
+    <string name="cd_back">목록으로 돌아가기</string>
+    <string name="volume_suffix">주</string>
+</resources>
